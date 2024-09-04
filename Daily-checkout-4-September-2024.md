@@ -14,7 +14,7 @@ Zoveel mogelijk elementen benoemen + alvast nadenken over css/js
 3. Wat is het nut van een comment?
 Zodat andere mensen je code beter kunnen begrijpen
 
-- TO DO:
+### TO DO:
 
 * Comments refinen op de my-tribe page
 * Met rode en groene pen de html + css benoemen op de schets van de i love web page
