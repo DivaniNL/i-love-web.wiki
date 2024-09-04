@@ -15,10 +15,10 @@ Zodat andere mensen je code beter kunnen begrijpen
 
 - TO DO:
 
-- Comments refinen op de my-tribe page
-- Met rode en groene pen de html + css benoemen op de schets van de i love web page
-- I love web pagina begin bouwen
-- Tekst maken over de Lessen van week 1 in markdowns:
+Comments refinen op de my-tribe page
+Met rode en groene pen de html + css benoemen op de schets van de i love web page
+I love web pagina begin bouwen
+Tekst maken over de Lessen van week 1 in markdowns:
 (my tribe page (schetsen en bugs), presentatie basis html/css/js (wat heb ik geleerd), i love web page schetsen)
 
 
