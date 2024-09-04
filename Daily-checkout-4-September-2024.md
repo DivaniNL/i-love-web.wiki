@@ -1,4 +1,4 @@
-##Daily Checkout 04-09-2024 
+## Daily Checkout 04-09-2024 
 ### Schrijf kort op wat je vandaag hebt gedaan
 
 1. Bugs gefixet bij mijn tribe profile card
