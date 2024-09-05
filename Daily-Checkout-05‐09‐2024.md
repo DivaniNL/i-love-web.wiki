@@ -14,7 +14,7 @@ Ik ben vanochtend met een uitklapbare sidebar begonnen. Ik moet enkel nog twee i
 
 3. Wat ga ik verder vandaag nog doen met JavaScript?
 
-Vandaag niks meer, het Javascript gedeelte van mijn uitvouwbare social media blok op mijn visitekaart werkt. Er zitten alleen nog wat bugs in de CSS en de HTML.
+> Vandaag niks meer, het Javascript gedeelte van mijn uitvouwbare social media blok op mijn visitekaart werkt. Er zitten alleen nog wat bugs in de CSS en de HTML.
 
 ## TO DO:
 
