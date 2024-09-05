@@ -44,3 +44,5 @@ function setActiveTab(){
 ```
 
 Op de I Love Website zullen hieronder afbeeldingen getoond worden van de schetsen voor deze website.
+
+Hier nog wat info over uitklapbaar social media blok
