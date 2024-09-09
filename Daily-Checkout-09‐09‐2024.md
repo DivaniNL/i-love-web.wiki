@@ -1,3 +1,5 @@
+## Daily Checkout 09‐09‐2024
+
 Vandaag zijn we begonnen aan de Squadpage-opdracht.
 Hiervoor hebben we een design geschetst + al onderzoek gedaan welke technieken we willen gebruiken en hoe we ze willen gebruiken.
 
