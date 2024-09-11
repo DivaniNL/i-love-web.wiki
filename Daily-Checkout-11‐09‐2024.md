@@ -16,5 +16,5 @@ Verder ga ik nog werken aan de my squad page. Hiervoor ga ik het volgende doen
 
 ### Schrijf drie studievragen op
 
-*   Hoe kan ik bij &lt;code> en <pre> tags ervoor zorgen dat ik mijn code niet links in de html hoef te plaatsen maar wel tabjes kan gebruiken?
+*   Hoe kan ik bij &lt;code&gt; en &lt;pre&gt; tags ervoor zorgen dat ik mijn code niet links in de html hoef te plaatsen maar wel tabjes kan gebruiken?
 *   is min-width altijd beter dan max-width (mobile-first)
