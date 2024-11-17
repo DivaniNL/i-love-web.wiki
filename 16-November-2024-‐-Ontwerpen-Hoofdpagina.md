@@ -1,6 +1,6 @@
 ## Design Day - 16 november 2024
 
-Vandaag heb ik de hoofdpagina ontworpen. Voorberteidingen hiervoor vonden al plaats tijdens de Sprint Planning (Analysefase)
+Vandaag heb ik de hoofdpagina ontworpen. Voorbereidingen hiervoor vonden al plaats tijdens de Sprint Planning (Analysefase)
 Ik heb een aantal zaken aangepast ten opzichte van de oude hoofdpagina
 ### Dingen aangepast t.o.v. oude Homepagina (Desktop)
 
