@@ -23,4 +23,3 @@ In deze presentatie is de opdracht om snel het juiste vlak te selecteren waarin 
 
 ### Geef 1 iemand een compliment
 Ik heb Tom Deeterink een compliment gegeven omdat hij mij goed het verschil heeft uitgelegd tussen de **Law of Proximity** en de **Law of Common Region**
-NOG AFBEELDING TOEVOEGEN
