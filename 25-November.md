@@ -10,25 +10,24 @@ Slide 2: Hoofdpagina waarom Common Region Gestalt wet is gebruikt.
 
 Ik heb gekozen om de kleur aan te passen in de auteur en de border.
 De auteur omdat de auteur centraal staat bij red pers
-Ook de navigatie krijgt per categorie  een dingetje met die kleur (bolletje of streepje).
-**Waarom heb ik dit gedaan?** 
+Ook de navigatie krijgt per categorie  een dingetje met die kleur (bolletje of streepje).  
+**Waarom heb ik dit gedaan?**  
 Door de kleur krijgen de rubrieken ook een "categoriekleur". Hiermee kan je dus een kleur associeren met een rubriek. Dan weet je gelijk naar welke kleur je zoeken moet bij je volgende bezoek aan de website.
 
 
 ### Bij red pers variatie in Proximity:
 
 Ik heb de rubriueken meer witruimte ten opzichte vna elkaar gegeven.
-Ik heb de intro sectie wel dichtbij de eerste afbeelding gehouden, aangezien dit erbij hoort.
-**Waarom heb ik dit gedaan?**
-
+Ik heb de intro sectie wel dichtbij de eerste afbeelding gehouden, aangezien dit erbij hoort.  
+**Waarom heb ik dit gedaan?**  
 Door deze ruimte is het makkelijker te zien als een sectie eindigt, en een nieuwe begint. Het is nu duidelijker te zien dat de seperator die boven de artikels staat, erbij hoort.
 
 ### Bij red pers variatie in Common Region:
 
-Wordt al goed toegepast op de website bij het formulier op de contactpagina en de donatiesectie op de hoofdpagina. Maar aangezien ik niet lui ben heb ik nog nagedacht over een versie die hier beter op scoort
-**Wat heb ik hier gedaan?**
-Ik heb bij de rubriekkoppen (.seperator_rubriek) een extra verticaal lijntje toegevoegd.
-**Waarom heb ik dit gedaan?**
+Wordt al goed toegepast op de website bij het formulier op de contactpagina en de donatiesectie op de hoofdpagina. Maar aangezien ik niet lui ben heb ik nog nagedacht over een versie die hier beter op scoort.  
+**Wat heb ik hier gedaan?**  
+Ik heb bij de rubriekkoppen (.seperator_rubriek) een extra verticaal lijntje toegevoegd.  
+**Waarom heb ik dit gedaan?**  
 Door deze lijn is het makkelijker te zien dat de seperator die boven de artikels staat, bij de artikels eronder hoort.
 
 
