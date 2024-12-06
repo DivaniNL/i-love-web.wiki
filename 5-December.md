@@ -5,6 +5,6 @@ Ik heb ervoor gezorgd dat items toegevoegd en verwijderd kunnen worden uit een l
 Deze artikelen bevatten een ID, link, titel en auteur. Bij het toevoegen van een artikel wordt de leeslijst add button en de menuitem voor de leeslijst geupdatet
 
 
-to do:
+### to do:
 In leeslijst tooltip titel en auteur omwisselen
 Op leeslijstpagina kunnen verwijderen
