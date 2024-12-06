@@ -15,6 +15,18 @@ Het design moesten we controleren op de volgende punten:
 Wij hebben Jules, Saif en Karima beoordeeld:
 
 
+Jules:  
+https://github.com/julesbruins/fix-the-flow-interactive-website/issues/28  
+https://github.com/julesbruins/fix-the-flow-interactive-website/issues/29  
+https://github.com/julesbruins/fix-the-flow-interactive-website/issues/30  
+https://github.com/julesbruins/fix-the-flow-interactive-website/issues/31
+
+Saif:  
+https://github.com/Saif8599/fix-the-flow-interactive-website/issues/25  
+https://github.com/Saif8599/fix-the-flow-interactive-website/issues/26  
+https://github.com/Saif8599/fix-the-flow-interactive-website/issues/27  
+https://github.com/Saif8599/fix-the-flow-interactive-website/issues/28
+
 Karima:  
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/6  
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/7  
