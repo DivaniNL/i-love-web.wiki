@@ -15,12 +15,9 @@ Het design moesten we controleren op de volgende punten:
 Wij hebben Jules, Saif en Karima beoordeeld:
 
 
-Karima:
+Karima:  
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/6  
-
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/7  
-
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/8  
-
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/9  
 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/10
