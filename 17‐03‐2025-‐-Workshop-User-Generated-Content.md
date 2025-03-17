@@ -58,7 +58,7 @@ Ik zou bijvoorbeeld iets kunnen doen als:
       "id": 10,
       "created": "2025-02-24T10:40:28.884Z",
       "from": "Radio Veronica",
-      "text": "5 Likes",
+      "text": "5",
       "for": "Dylan / Likes for UserID / 2"
     },
         
