@@ -52,10 +52,10 @@ Hieronder is een stuk JSON van de users:
 Ik heb dit probleem bij een docent aangekaart (Krijn). Krijn gaat een Messages table toevoegen aan onze databasegroep om ervoor te zorgen dat iedereen zijn eigen POSTS-requests kan maken doormiddel van een POST. Iedereen kan met een zelfgemaakte Syntax voor de For: waarde bedenken, en deze gebruiken voor de request.
 
 Ik zou bijvoorbeeld iets kunnen doen als:
-    {
-      "id": 10,
-      "created": "2025-02-24T10:40:28.884Z",
-      "from": "Radio Veronica",
-      "text": "5 Likes",
-      "for": "Dylan / Likes for UserID / 2"
-    },
+   ` {`
+      `"id": 10,`
+      `"created": "2025-02-24T10:40:28.884Z",`
+      `"from": "Radio Veronica",`
+      `"text": "5 Likes",`
+      `"for": "Dylan / Likes for UserID / 2"`
+    `},`
