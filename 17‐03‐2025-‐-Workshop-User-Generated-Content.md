@@ -62,3 +62,25 @@ Ik zou bijvoorbeeld iets kunnen doen als:
       "for": "Dylan / Likes for UserID / 2"
     },
         
+Hierna bedacht ik nog een knelpunt. hoe kan ik het verschil ontdekken tussen iemand die de DJ al heeft geliked, en wie nog niet.
+Ik heb hierover gebrainstormt en het volgende hiervoor bedacht:
+
+In dat geval moet er een soort login komen, waar er dus ook herkend kan worden welk persoon de like heeft gegeven.
+Dan zou elke like apart in de database moeten staa, we gaan immers ook POSTEN en niet UPDATEN. Dan had boenstaande manier ook niet gewerkt.
+
+Een voorbeeld van twee likes zou dan zijn:
+
+    {
+      "id": 10,
+      "created": "2025-02-24T10:40:28.884Z",
+      "from": "UserLoggedin / DivaniNL",
+      "text": "Like",
+      "for": "Like for UserID / 2"
+    },
+    {
+      "id": 11,
+      "created": "2025-02-24T10:40:28.884Z",
+      "from": "UserLoggedin / Ju5tu5",
+      "text": "Like",
+      "for": "Like for UserID / 2"
+    },
