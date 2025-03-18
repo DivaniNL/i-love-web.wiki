@@ -1,3 +1,4 @@
+# 17‐03‐2025 ‐ Workshop Sprint Planning
 Nieuwe studio! We hebben een nieuwe indeling van de studio en het aquarium.
 De studio is voor stil werken met elkaar en het aquarium is voor kletsen en spelletjes. De pingpongtafel is in aantocht.
 
