@@ -2,7 +2,7 @@ Nieuwe studio! We hebben een nieuwe indeling van de studio en het aquarium.
 De studio is voor stil werken met elkaar en het aquarium is voor kletsen en spelletjes. De pingpongtafel is in aantocht.
 
 
-Hierna hadden we de Workshop Sprint Review waarin we eerst keken naar wart Progressive enhancement is.
+Hierna hadden we de Workshop Sprint Planning waarin we eerst keken naar wart Progressive enhancement is.
 
 Hieronder zijn de drie stappen van Progrogressive Enhancement (een code strategie waarmee je er kunt orgen dat je website het altijd doet)
 
