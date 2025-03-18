@@ -3,7 +3,7 @@ De studio is voor stil werken met elkaar en het aquarium is voor kletsen en spel
 
 
 Hierna hadden we de Workshop Sprint Planning waarin we eerst keken naar wart Progressive enhancement is.
-
+## 17‐03‐2025 ‐ Workshop Sprint Planning
 Hieronder zijn de drie stappen van Progrogressive Enhancement (een code strategie waarmee je er kunt orgen dat je website het altijd doet)
 
 1. Bepaal de core functionality van wat je wilt maken
