@@ -111,6 +111,7 @@ Hieronder een stuk code waarin ik dit laat zien:
 
 https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L307-L316
 
+Punten: 3
 
 ***
 
@@ -217,6 +218,8 @@ Ik denk dat ik wel weet hoe dit moet, met een default filter. Ik heb het zelf no
 Punten: 0
 
 
+***
+
 
 
 **17. Ik heb een strategie voor debuggen in Liquid**
@@ -226,6 +229,9 @@ In liquid kan je debuggen met `| json` om de JSON data te tonen zodat je kan kij
 https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/views/12-04-experiment-directus.liquid#L1
 
 Punten: 3
+
+***
+
 
 **18. Ik kan data fetchen uit een REST API**
 
@@ -335,4 +341,4 @@ Punten 3
 
 ***
 
-Totaal aantal punten
+Totaal aantal punten: 66/75 punten. Omgerekend naar een cijfer is dit een 8,9.
