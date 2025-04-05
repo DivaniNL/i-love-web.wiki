@@ -197,25 +197,142 @@ Punten: 3
 
 **15. Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen**
 
+Een foreach loop wordt gebruikt om door een array (in dit geval data) te loopen en voor elke instantie van de array iets uit te voeren.
+
+Hieronder een voorbeeld van een loop in mijn code:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/views/deejays.liquid#L28-L37
+
+Punten: 3
+
+
+***
+
 
 
 **16. Ik kan in Liquid een controle maken waarmee een image niet getoond wordt als deze niet in de database is ingevuld**
 
+Ik denk dat ik wel weet hoe dit moet, met een default filter. Ik heb het zelf nog niet in mijn code gebruikt, dus mijn code zal nu wel een beetje buggen als een DJ geen afbeelding heeft.
+
+Punten: 0
+
+
+
+
 **17. Ik heb een strategie voor debuggen in Liquid**
+
+In liquid kan je debuggen met `| json` om de JSON data te tonen zodat je kan kijken waar het misgaat in je code. Uiteraard staat deze code nu niet in mijn project, maar heb nog een voorbeeld uit de workshop van vorige sprint:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/views/12-04-experiment-directus.liquid#L1
+
+Punten: 3
 
 **18. Ik kan data fetchen uit een REST API**
 
+Ik heb dit zeker gedaan.
+
+Hieronder een stuk code uit deze sprint:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L258-L262
+
+Punten: 3
+
+
+***
+
+
 **19. Ik snap het verschil tussen HTTP requests van de methodes GET en POST**
+
+Met een GET-request kan je data ophalen en met een POST-request data uploaden.
+
+Hieronder een voorbeeld van een POST HTTP-Request:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L328-L342
+
+Hieronder een voorbeeld van een GET HTTP-Request:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L258
+
+Punten: 3
+
+
+***
+
 
 **20. Ik kan data uit een REST API filteren of sorteren**
 
+Ik heb dit nog niet zelf gedaan, heb code hiervoor laten genereren:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L236-L244
+
+Ik snap wel overigens wat er gtebeurd. In deze code wordt een record alleen doorgevoerd als een user_id nog niet aan de beurt is geweest, hierdoor voorkom je dat er dubbele users in de data zitten die doorgegeven wordt aan liquid.
+
+Punten: 2
+
+
+***
+
+
 **21. Ik snap wat het async keyword doet in JavaScript code**
+
+Met een async function kan je wachten op een functie met await. Dit gebruik ik in dit project om de data pas te verwerken als deze volledig is ingeladen.
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L319-L328
+
+Ik heb dit zelfstandig gedaan, maar ik vond het nog wel lastig om dit te begrijpen. Daarom geef ik mezelf alsnog 2 punten
+
+Punten: 2
+
+***
+
+
 
 **22. Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON**
 
+Punten: 0
+
+***
+
+
 **23. Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten**
+
+Server side Javascript gebruik je voor code die eenmalig nodig is bij het starten van de server, of bij het laden van een route.
+
+Client-side Javascript gebruik je bij acties die vaker uitgevoerd worden (Bijvoorbeeld een eventListener)
+
+Punten: 3
+
+***
+
 
 **24. Ik kan formulier data die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina**
 
+Ik denk dat ik begrijp wat hier bedoelt wordt.
+
+Ik heb code in een bepaalde key gezet in de JSON:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L333-L336
+
+Hier filter ik weer op bij mijn GET voor de likes:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L258
+
+Punten: 3?
+
+
+***
+
+
 **25. Ik kan formulier data die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API**
 
+
+Dit doe ik hier:
+
+https://github.com/DivaniNL/the-web-is-for-everyone-interactive-functionality/blob/c2a37fe142025be721f219cb677e67f170d931b8/server.js#L319-L342
+
+Punten 3
+
+
+***
+
+Totaal aantal punten
