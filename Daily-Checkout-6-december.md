@@ -16,10 +16,13 @@ Wij hebben Jules, Saif en Karima beoordeeld:
 
 
 Jules:
-https://github.com/julesbruins/fix-the-flow-interactive-website/issues/28https://github.com/julesbruins/fix-the-flow-interactive-website/issues/29https://github.com/julesbruins/fix-the-flow-interactive-website/issues/30https://github.com/julesbruins/fix-the-flow-interactive-website/issues/31
+
+https://github.com/julesbruins/fix-the-flow-interactive-website/issues/28 https://github.com/julesbruins/fix-the-flow-interactive-website/issues/29 https://github.com/julesbruins/fix-the-flow-interactive-website/issues/30 https://github.com/julesbruins/fix-the-flow-interactive-website/issues/31
 
 Saif:
-https://github.com/Saif8599/fix-the-flow-interactive-website/issues/25https://github.com/Saif8599/fix-the-flow-interactive-website/issues/26https://github.com/Saif8599/fix-the-flow-interactive-website/issues/27https://github.com/Saif8599/fix-the-flow-interactive-website/issues/28
+
+https://github.com/Saif8599/fix-the-flow-interactive-website/issues/25 https://github.com/Saif8599/fix-the-flow-interactive-website/issues/26 https://github.com/Saif8599/fix-the-flow-interactive-website/issues/27 https://github.com/Saif8599/fix-the-flow-interactive-website/issues/28
 
 Karima:
-https://github.com/Karima002/fix-the-flow-interactive-website-/issues/6https://github.com/Karima002/fix-the-flow-interactive-website-/issues/7https://github.com/Karima002/fix-the-flow-interactive-website-/issues/8https://github.com/Karima002/fix-the-flow-interactive-website-/issues/9https://github.com/Karima002/fix-the-flow-interactive-website-/issues/10
+
+https://github.com/Karima002/fix-the-flow-interactive-website-/issues/6 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/7 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/8 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/9 https://github.com/Karima002/fix-the-flow-interactive-website-/issues/10
