@@ -1,4 +1,4 @@
-## **We love Web – Talk van Ischa Gast**  
+## **We ❤️ Web – Talk van Ischa Gast**  
 
 **Spreker:** Ischa Gast  
 **Werkt bij:** Schiphol  
