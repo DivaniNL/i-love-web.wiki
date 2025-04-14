@@ -16,6 +16,10 @@ paint individual nodes
 
 
 We gaan een performance test doen van onze middelbare school via lighthouse
+
+
+
+page speed insights geeft info van alle chrome users en geeft samenvatting of het performet op bepaald gedeelte
 Die van mij:
 
 <img width="1427" alt="Scherm­afbeelding 2025-04-14 om 10 40 56" src="https://github.com/user-attachments/assets/2a6f26d2-a4bd-4b92-a609-c7650c27c13c" />
