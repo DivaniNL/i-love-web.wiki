@@ -5,7 +5,7 @@ Subject: Workshop Performance
 ---
 
 
-Web performance = hoe snel content laadf en renderd en hoe goed het reageert op user ineteractie
+Web performance = hoe snel content laad en rendert en hoe goed het reageert op user ineteractie
 
 Render tree
 DOM TRee
@@ -37,11 +37,13 @@ Wij moesten met ons groepje custom fonts/icon fonts onderzoeken wat er gebeurt a
 
 Via een adblocker hebben we de bron van de font op hva weggehaald
 
-cusotm font met faalback
+custom font met fallback
+
 <img width="660" alt="Scherm­afbeelding 2025-04-14 om 11 31 20" src="https://github.com/user-attachments/assets/1990b6e9-6a8a-4eaa-8ec0-87a9dd668676" />
 
 
 custom font zonder fallback
+
 <img width="1319" alt="Scherm­afbeelding 2025-04-14 om 11 24 59" src="https://github.com/user-attachments/assets/5e0494cc-564f-4667-8c6d-e5967b7f5696" />
 
 
