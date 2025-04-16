@@ -1,6 +1,7 @@
 ---
-
-
+Term: 2
+Sprint: 10
+Subject: Critical Render Path & Layout shifts
 ---
 
 ## Critical render path
