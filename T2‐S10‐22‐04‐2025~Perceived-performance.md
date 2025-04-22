@@ -49,6 +49,4 @@ Dit voelt natuurlijker aan dan een lineaire balk en voorkomt frustratie bij lang
 
 ---
 
-Laat het me weten als je dit wil uitbreiden met voorbeelden of richtlijnen voor jouw eigen project!
-
 
