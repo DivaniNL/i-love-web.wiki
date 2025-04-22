@@ -11,11 +11,11 @@ bijvoorbeeld bij pinterest is er bij het laden de juiste breedte hoogte, en bela
 
 visual time for response
 
-< 300ms - instnat response
+onder de 300ms - instant response
 300ms - 2s - normal response time (enkel een succes state)
 
 2-5s tell the user they are waiting (voeg loading state toe)
->5s do something more to keep the user waiting (bijvoorbeeld upload bij wetransfer)
+groter dan 5 seconden: do something more to keep the user waiting (bijvoorbeeld upload bij wetransfer)
 Bijvoorbeeld wat tekstuele dingen, een spinner, we zijn er bijna, hang in there etc. je kan cancellen
 
 progressiebar met ease-in
