@@ -33,3 +33,5 @@ list-style-type:""
 
 nog uit zoeken:
 https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior-x
+
+scroll snap events
