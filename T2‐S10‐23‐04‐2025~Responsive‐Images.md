@@ -14,6 +14,14 @@ In CSS kun je ook image-set() gebruiken voor responsive images bij backgrounds
 ```
 background-image: x.jpg
 backgroiund-iamge: iamge-set()
+
+
+
+### Nog meer geleerd:
+
+list items zonder bullets maar dat het wel ls een list wordt gezien:
+
+list-style-type:""
 ```
 
 
