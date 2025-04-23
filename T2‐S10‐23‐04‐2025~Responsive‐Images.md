@@ -16,6 +16,13 @@ background-image: x.jpg
 backgroiund-iamge: iamge-set()
 
 
+```
+<picture>
+ <source media="(max-width: 600px)" src="...."
+ <source media="(max-width: 800px)" src="...."
+</picture>
+```
+
 
 ### Nog meer geleerd:
 
@@ -24,11 +31,5 @@ list items zonder bullets maar dat het wel ls een list wordt gezien:
 list-style-type:""
 ```
 
-
-
-```
-<picture>
- <source media="(max-width: 600px)" src="...."
- <source media="(max-width: 800px)" src="...."
-</picture>
-```
+nog uit zoeken:
+https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior-x
