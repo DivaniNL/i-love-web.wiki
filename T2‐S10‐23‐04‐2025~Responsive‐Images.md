@@ -15,7 +15,7 @@ In CSS kun je ook image-set() gebruiken voor responsive images bij backgrounds
 background-image: x.jpg
 backgroiund-iamge: iamge-set()
 
-
+```
 ```
 <picture>
  <source media="(max-width: 600px)" src="...."
@@ -29,7 +29,6 @@ backgroiund-iamge: iamge-set()
 list items zonder bullets maar dat het wel ls een list wordt gezien:
 
 list-style-type:""
-```
 
 nog uit zoeken:
 https://developer.mozilla.org/en-US/docs/Web/CSS/overscroll-behavior-x
