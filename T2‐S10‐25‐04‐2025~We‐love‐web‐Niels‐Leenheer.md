@@ -82,3 +82,6 @@ hier als de b geclosed wordt ziet de code dat hij eerst de i nog moet afsluiten,
 2: bold+italic
 3: italic
 
+
+
+
