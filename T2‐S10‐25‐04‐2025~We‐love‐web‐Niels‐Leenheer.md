@@ -70,3 +70,15 @@ ook maakt de treebuilder ontbrekende elementen aan:
 als je bijvoorbeeld alleen een anchro element hebt (A)
 htmlHTML element + htmlHeadHead element + htmlBodyelement, 
 dan ziet hij dat de a in de body kan, gooit ie m erin
+
+ook herstelt hij fouten:
+
+als hij dingen tegenkomt wat niet juist genest is;
+bijv:
+`<b>1<i>2</b>3</i>`
+hier als de b geclosed wordt ziet de code dat hij eerst de i nog moet afsluiten, en abij de 3 ziet hij dat hij nog fortmat elements nog niet "echt" gesloten heeft.
+
+1: bold
+2: bold+italic
+3: italic
+
