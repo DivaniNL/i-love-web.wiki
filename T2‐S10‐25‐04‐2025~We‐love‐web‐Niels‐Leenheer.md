@@ -54,3 +54,19 @@ Analyseer html teken voor teken
 `<a href="#">`
 Hij leest dit letter voor letter en snapt hij de onderdelen van een tag html
 hij zie t oh dit is een a, hij heeft een attribute href en een value #
+
+Door een fout heeft html een fallback om een element af te sluiten
+
+`<a<a<a<a>
+dit is een tag
+</a<a<a<a>`
+
+
+### tree builder
+
+krijgt tokens van de tokeniser en bouwt daar de DOM mee
+
+ook maakt de treebuilder ontbrekende elementen aan:
+als je bijvoorbeeld alleen een anchro element hebt (A)
+htmlHTML element + htmlHeadHead element + htmlBodyelement, 
+dan ziet hij dat de a in de body kan, gooit ie m erin
