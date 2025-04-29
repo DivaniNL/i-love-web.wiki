@@ -1,3 +1,9 @@
+---
+Term: 2  
+Sprint: 9  
+Subject: We ❤️ Web met Isha Gast  
+---
+
 ## **We ❤️ Web – Talk van Ischa Gast**  
 
 **Spreker:** Ischa Gast  
@@ -39,5 +45,5 @@
 
 **Handige tools:**  
 - [[Color Contrast Analyser](https://www.tpgi.com/color-contrast-checker/)](https://www.tpgi.com/color-contrast-checker/) – Test of tekstkleuren voldoende contrast hebben.  
-- [[Contrast Finder](https://contrast-finder.tanaguru.com/)](https://contrast-finder.tanaguru.com/) – Vind alternatieve kleuren met beter contrast.  
+- [[Contrast Finder](https://contrast-finder.tanaguru.com/)](https://contrast-finder.tanaguru.com/) – Vind alternatieve kleuren met beter contrast.
 

@@ -1,4 +1,10 @@
-## 17 Januari - We love Web met Dave Bitter
+---
+Term: 1  
+Sprint: 6  
+Subject: We ❤️ Web met Dave Ditter  
+---
+
+## 17 Januari - We ❤️ Web met Dave Bitter
 
 Vandaag hebben we een presentatie gehad van Dave Bitter over zijn liefde voor het web. Hieronder een samenvatting van de presentatie:
 

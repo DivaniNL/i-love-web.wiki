@@ -1,3 +1,9 @@
+---
+Term: 2  
+Sprint: 9  
+Subject: Huiswerkopdracht  
+---
+
 ## Huiswerkopdracht  
 
 Vraag een familielid (zoals een ouder, opa, oma, oom of tante) of ze weleens een website hebben geprobeerd te gebruiken die niet werkte op hun apparaat. Misschien klaagde je vader ooit dat "die site het nooit doet" op zijn oude laptop, of riep je oma gefrustreerd dat "alles verdwenen is" toen ze iets probeerde op haar telefoon.

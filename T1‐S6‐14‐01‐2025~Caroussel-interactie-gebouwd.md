@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 6  
+Subject: Caroussel Interactie Gebouwd  
+---
+
 ## 14 Januari ‐ Carousel interactie
 
 Vandaag heb ik de interactie geprogrammeerd.

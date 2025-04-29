@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 6  
+Subject: Caroussel Flowcart Gemaakt  
+---
+
 ## 14 Januari - Flowchart Carousel interactie
 
 Vandaag heb ik een flowchart gemaakt voor de carousel interactie.

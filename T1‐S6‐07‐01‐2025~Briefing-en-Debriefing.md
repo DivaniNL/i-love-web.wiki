@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 6  
+Subject: Briefing en Debriefing  
+---
+
 ## Briefing/Debriefing JUST
 
 Vandaag ben ik samen met mijn groepje (bestaande uit ook Marcin, Miel en Reyhan) op bezoek geweest bij JUST in Den Haag.

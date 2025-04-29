@@ -1,3 +1,9 @@
+---
+Term: 2  
+Sprint: 7  
+Subject: We ❤️ Web met Kilian Valkhof  
+---
+
 ## Daily checkout 14-02-2025
 
 ### Code-Design review

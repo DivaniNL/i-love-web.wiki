@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 3  
+Subject: We ❤️ Web Dion Pieters  
+---
+
 ## 18 Oktober 2024 - We ❤️ Web [Dion Pieters]
 
 Tijdens het We ❤️ Web event gaf Dion Pieters, Creative Developer en docent bij FDND, tips over zijn ervaringen bij het maken van een portfolio.  

@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 4  
+Subject: CSS Challenge States  
+---
+
 ### Daily Checkout 26-11: CSS Challenge States  
 
 Vandaag hebben we uitleg gekregen over wat je met CSS kunt doen voor inputs en states. Hier zijn mijn notities en een samenvatting van wat ik heb geleerd:  
@@ -124,4 +130,4 @@ In plaats van meerdere selectors afzonderlijk te schrijven:
 ---
 
 #### **Codepen**  
-Mijn oefeningen zijn te zien op [[CodePen](https://codepen.io/Dylan-HvA/pen/PwYoPgQ)](https://codepen.io/Dylan-HvA/pen/PwYoPgQ).  
+Mijn oefeningen zijn te zien op [[CodePen](https://codepen.io/Dylan-HvA/pen/PwYoPgQ)](https://codepen.io/Dylan-HvA/pen/PwYoPgQ).

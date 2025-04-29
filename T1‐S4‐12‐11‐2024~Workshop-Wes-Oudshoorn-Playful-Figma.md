@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 4  
+Subject: Workshop Wes Oudshoorn Playful Figma  
+---
+
 ## Workshop Wes Oudshoorn [Playful Figma]
 
 Op 12 november 2024 volgde ik een inspirerende workshop van Wes Oudshoorn, getiteld *Playful Figma*. Wes is een ervaren designer en ontwikkelaar, 36 jaar oud, die zijn eerste website al in 2002 maakte. In 2012 richtte hij AppSignal op, een tool die ontwikkelaars helpt om versies van hun code te monitoren en bij te houden waar de prestaties achteruitgaan of waar fouten optreden. AppSignal biedt waardevolle inzichten om efficiënter te ontwikkelen en codeproblemen snel te identificeren.

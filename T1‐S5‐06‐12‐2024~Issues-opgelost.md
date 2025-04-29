@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 5  
+Subject: Issues Opgelost  
+---
+
 ## 6 December 2024
 
 ### Issues opgelost

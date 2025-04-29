@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 4  
+Subject: Code Review  
+---
+
 ## Code Review 22‐11‐2024
 Vandaag (22-11-2024) hebben we met 4 klasgenoten elkaars werk ge-reviewd.
 

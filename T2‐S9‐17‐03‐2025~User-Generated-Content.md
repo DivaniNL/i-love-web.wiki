@@ -1,3 +1,9 @@
+---
+Term: 2  
+Sprint: 9  
+Subject: User Generated Content  
+---
+
 ## 17‐03‐2025 ‐ Workshop User Generated Content
 
 We gaan met ons groepje overleggen wat we kunnen maken waarbij je gegevens in jullie Directus database aan moet passen of toe moet voegen. 
@@ -11,7 +17,6 @@ Hieronder mijn snelle schets:
 ![IMG_4835 2](https://github.com/user-attachments/assets/0e55412b-5d48-4e3b-946b-480370d9f5f9)
 
 Meer mensen aan onze tafel willen graag likes maken en we denken dat het haalbaar is door een like attribuut toe te voegen aan de Directus structuur.
-
 
 Hierna hebben we samen onze Directus database geanalyseerd, en voor zichzelf mogelijke problemen en knelpunten genoteerd die je verwacht voor jouw idee. 
 

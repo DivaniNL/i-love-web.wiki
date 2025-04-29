@@ -1,7 +1,12 @@
+---
+Term: 2  
+Sprint: 9  
+Subject: Sprint Planning  
+---
+
 ## 17‐03‐2025 ‐ Workshop Sprint Planning
 Nieuwe studio! We hebben een nieuwe indeling van de studio en het aquarium.
 De studio is voor stil werken met elkaar en het aquarium is voor kletsen en spelletjes. De pingpongtafel is in aantocht.
-
 
 Hierna hadden we de Workshop Sprint Planning waarin we eerst keken naar wart Progressive enhancement is.
 ### 17‐03‐2025 ‐ Workshop Sprint Planning
@@ -20,7 +25,6 @@ Teken op het whiteboard hoe de roltrap een voorbeeld van Progressive Enhancement
 Wat gebeurt er in stap 1, 2 en 3
 
 ![IMG_4830](https://github.com/user-attachments/assets/52584a2e-3c4d-424d-8831-579489a0cfd9)
-
 
 Hierna werd ons uitgelegd dat we RAPPE websites te laten maken
 

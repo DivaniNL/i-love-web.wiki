@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 6  
+Subject: One Column Layout  
+---
+
 ## One Column Layout 9-1-25
 
 Vandaag heb ik wat handigs geleerd. De CSS clamp functie.  

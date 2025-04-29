@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 4  
+Subject: Opdracht Betreft Cascasde en Specificity  
+---
+
 ## Opdracht betreft Cascasde en Specificity [13-11-2024]
 Na de Workshop "stylesheets for styleguides" zijn we zelf aan de slag gegaan met verschillende experimenten betreft Cascasde en Specificity.
 

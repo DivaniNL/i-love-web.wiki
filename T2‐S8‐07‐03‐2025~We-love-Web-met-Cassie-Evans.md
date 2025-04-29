@@ -1,3 +1,9 @@
+---
+Term: 2  
+Sprint: 8  
+Subject: We ❤️ Web met Cassie Evans  
+---
+
 ## 07-03-2025 - WE ❤️ WEB
 
 Evenement: We Love Web – Presentatie Cassie Evans over GSAP
