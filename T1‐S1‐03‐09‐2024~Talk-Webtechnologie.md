@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 1  
+Subject: Talk Webtechnologie  
+---
+
 ## Talk Webtechnologie 03-09-2024
 
 ### Wat heb ik voor nieuws tijdens deze presentatie geleerd?

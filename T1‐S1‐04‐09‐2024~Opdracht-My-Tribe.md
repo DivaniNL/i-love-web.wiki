@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 1  
+Subject: Opdracht My Tribe  
+---
+
 ## My Tribe
 
 Voor deze opdracht moesten we een online visitekaartje maken in je eigen stijl.

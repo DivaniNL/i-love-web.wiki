@@ -1,3 +1,9 @@
+---
+Term: 1  
+Sprint: 2  
+Subject: Sprint Planning  
+---
+
 ## Checkout Sprint planning (maandag 23-09-24)
 
 ### Wat heb je vandaag gedaan?
@@ -14,4 +20,3 @@ Vandaag hebben we een briefing gekregen van onze opdrachtgever. We hebben gehoor
 ### Formuleer twee leervragen over wat je deze week wil leren.
 * Ik wil meer duidelijkheid over de gang van het project.
 * Wat kan ik allemaal met Gradients?
- 
