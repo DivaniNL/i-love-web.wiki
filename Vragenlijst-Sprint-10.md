@@ -46,18 +46,73 @@ Loggen (client):
 
 https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/views/deejays.liquid#L128
 
-Schrijven naar testbesrtand:
+Schrijven naar testbestand:
 https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L280-L286
 
+Liquid code debuggen:
 
-### Ik kan GET en POST routes aanmaken en request parameters gebruiken 
+In liquid kan je code debuggen op de volgende manier {{ variabele | json }}
+
+Punten: 3
+
+### Ik kan GET en POST routes aanmaken en request parameters gebruiken
+
+Ik kan dit. Ik heb in server.js GET en POST routes gemaakt met app.get en app.post
+
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L308-L317
+
+Ook kan ik request parameters gebruiken om de post te specificeren:
+
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L320-L343
+
+Punten: 3
+
 ### Ik kan server-side JSON data fetchen uit een REST API
+
+Ik kan dit doen met een await fetch. Dit heb ik onderhand al meerdere keren gedaan:
+Hier is een voorbeeld waarin te zien is dat ik alle likes van een DJ ophaal
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L258
+
+
 ### Ik kan data uit een REST API filteren of sorteren
+
+Ik kan met de ?sort en ?filter filteren en sorteren.
+Met filteren laat je alleen de data zien die voldoet aan een bepaalde eis. Met sorteren kan je de volgorde van de opgehaalde data aanpassen op basis van een voorwaarde.
+
+Sort:
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L23
+
+Filter:
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/server.js#L258
+
+Punten: 3
  
 ### Ik snap wat het async keyword doet in JavaScript code
+
+Ik snap het verschil nog niet tussen async en await functions, heb het wel beide gebruikt.
+
+Punten: 1
 ### Ik weet wat het doel is van een try/catch block en kan het gebruiken bij het parsen van JSON
+
+Dit heb ik nog niet gedaan
+
+Punten: 0
+
 ### Ik kan met een client-side fetch een werkend formulier verrijken
+
+Dit heb ik gedaan. Hiermee kan je een bijvoorbeeld een POST-Request uitvoeren zonder dat de pagina rtefreshed.
+
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/views/deejays.liquid#L123-L239
+Ik zou alleen de domparser code nog niet zelf kunnen bedenken
+
+Punten: 2
+
 ### Ik kan multi-page en single-page view transitions inzetten en aanpassen
+
+Beide heb ik gedaan.
+
+Multipage
+
 ### Ik kan verschillende manieren van responsive images uitleggen en toepassen
  
 ### Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
