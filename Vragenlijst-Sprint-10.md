@@ -111,23 +111,95 @@ Punten: 2
 
 Beide heb ik gedaan.
 
-Multipage
+Multipage:
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/public/css/view-transition.css#L1-L35
+
+Single page
+
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/public/css/view-transition.css#L36-L63
+
+De single page transition wordt ook geholpen door client side JS
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/views/deejays.liquid#L210-L224
+
+Punten: 3
 
 ### Ik kan verschillende manieren van responsive images uitleggen en toepassen
+
+Ik heb een manier gevonden om responsive images toe te voegen, met de sources, alleen ben ik er nog niet tevreden over.
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/views/deejays.liquid#L25-L35
+
+Ook weet ik dat het kan met srcset, maar nog niet de moed gevonden om dit uit te zoeken.
+
+Punten: 2
  
 ### Ik weet hoe ik de resultaten van een performance audit moet interpreteren en hoe ik performance problemen kan oplossen
+
+Deels, ik weet de drie manieren om performance te testen: Lighthouse, PageSpeed Insights, WebPageTest (waterfall).
+
+Aan de hand van het probleem wat voort doet: langzaam ladende images, cls, geen moderne image types kan je een probleem verhelpen.
+
+Punten: 1
+
+
 ### Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement
+
+Ik denk dat ik weet wat hiermee bedoelt wordt,
+
+Ik heb als voorbeeld view transitions gemaakt die alleen werken als het door de browser gesupport wordt. Zo niet blijft de basisfunctionaliteit werken. Hier een voorbeeld waar ik feature detection doe:
+https://github.com/DivaniNL/user-experience-enhanced-website/blob/6a018e2db493594a1b6f0bba1f489603a455d55e/views/deejays.liquid#L210
+
+
 ### Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers
-### Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten
+
+Je moet allereerst met HTML en minimale CSS de **Core Functionaliteit** bouwen. Daarna kan je met CSS en JS feature detection aan, nieuwe functies toevoegen die de ervaring voor de gebruiker beter maakt, of mooier.
+
+
+### Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten.
+Ja,
+Objecten lijken een beetje op arrays, behalve dat een object vaak de "key+value" structuur heeft en de syntax anders is. Een object is een lijst met properties. 
+Een array is een lijst met waardes (integers, strings en booleans)
+Een string is een waarde die wordt gezien als een soort tekst, en heeft geen numerieke waarde, in tegenstelling tot een integer.
+Een loop is vanzelf sprekend, een stuk code wat loop
+Variabelen zijn keywords die een waarde hebben die veranderen kan.
+Functies zijn stukken code die je kan herhalen door de functie uit te voeren
+Parameters zijn variabelen die je met een functie kan meesturen
+
+
 ### Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop
- 
+Closures en Promises niet,
+Callbakcs zijn functies die je meegeeft aan een andere functie als een variabele.
+De scope is het gebied waarop code weet wat hij moet doen. Een variabele die in een functie wordt AANGEMAAKT, werkt bijvoorbeeld niet buiten de scope van de functie.
+De event loop is eigenlijk het proces wat de JS doorloopt om de code te lezen.
+
+Punten: 1
+
 ### Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen
+
+Punten: 0
+
 ### Ik weet hoe ik formulieren pro-actief kan valideren met client-side code
+
+Dit zal waarschijnlijk iets te maken hebben met Regex + onchange, maar dit krijgen we volgende sprint.
+
+
 ### Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf
+
+Regel 1 van ARIA is volgensmij: gebruik geen ARIA als er al een andere methode in HTML is om het probleem op te lossen, bijvoorbeeld de <title> tag in SVG
 ### Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen
-### Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren
+
+Layoutshifts zijn irritant. Het zijn verschijnselen die plaats vinden als content verschuift na de FCP. Als je layout shifts oplost is de gebruikerservaring beter, aangezien er niet per ongeluk op iets anders geklikt kan worden.
+
+Layout shifts kan je prima meten met lighthouse. Ook kan je onderzoeken wat er gebeurd door de throtteling op 3G te zetten, en als je bij lighthouse sorteert op CLS issues ligt hij het toe.
+
+### Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren.
+
+De core web vitals (LCP, TFI, CLS) zijn te meten met performance audits
  
 ### Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen
+
+Perceived performance
+
+
 ### Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren
 ### Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen
 ### Ik kan scroll-driven animations inzetten om de UI beter te maken
