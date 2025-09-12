@@ -29,3 +29,10 @@ Eeen aantal highlight projecten waar gewerkt heeft bij fdnd:
 Heeft ook gewerkt met lifely
 
 
+na stage bij funda mocht niet blijven en gewerkt bij limoengroen gefocusst op toegankelijjheid en drupal. Later kreeg hij een bericht van funda of hij weer kon komen werken
+
+nu werkt hij 6 maanden bij funda. team bestaat uit senior engineer 2 backenderts een qa en een po
+
+Tools gebruiken daar: nuxt, vue, TS, tailwind.css
+
+ze werken agile en in sprints van 2 weken
